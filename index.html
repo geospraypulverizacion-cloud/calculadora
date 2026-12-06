@@ -277,5 +277,17 @@ upd();setTab(S.tab==='rec'?'rec':'calc');
 }
 </script>
 <script>try{if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}</script>
+<script>
+window.goatcounter={no_onload:false};
+(function(){
+  function ev(path,title){var n=0;(function go(){if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:path,title:title,event:true})}else if(n++<40){setTimeout(go,250)}})()}
+  try{
+    var inst=window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
+    if(inst)ev('abierta-desde-icono','App abierta desde el ícono');
+    window.addEventListener('appinstalled',function(){ev('instalada','App instalada')});
+  }catch(e){}
+})();
+</script>
+<script data-goatcounter="https://geospray.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
